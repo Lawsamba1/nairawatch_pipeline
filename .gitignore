@@ -1,0 +1,21 @@
+# adding file.env
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Airflow / Docker
+logs/
+*.log
+airflow.db
+
+# Data - too big for GitHub, keep only code
+data/raw/
+data/clean/
+*.parquet
+
+# OS
+.DS_Store
+Thumbs.db
